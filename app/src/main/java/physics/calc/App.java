@@ -15,11 +15,21 @@ public class App {
     public static void main(String[] args) {
         Calculator calc = new Calculator();
         Calculator.Result result = calc.new Result();
-        
-        result = calc.calculate(3,2,25, result);
+        System.out.println("stats with end angle");
+        result = calc.calculateWithEndAngle(3.465,1.8288,-15, result);
         System.out.println(result.time);
         System.out.println(result.hoodAngle);
         System.out.println(result.Velocity);
+        System.out.println(result.finalAngle);
+        System.out.println(result.RPM);
+
+        System.out.println("stats with goal height");
+        result = calc.calculateWithGoalHeight(3.465,1.8288,2.286, result);
+        System.out.println(result.time);
+        System.out.println(result.hoodAngle);
+        System.out.println(result.Velocity);
+        System.out.println(result.finalAngle);
+        System.out.println(result.RPM);
     }
     
 
